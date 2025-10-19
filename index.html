@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="board-wrapper">
+        <div class="scale-container">
+                <div class="scale-y">
+                    <div class="scale">8</div>
+                    <div class="scale">7</div>
+                    <div class="scale">6</div>
+                    <div class="scale">5</div>
+                    <div class="scale">4</div>
+                    <div class="scale">3</div>
+                    <div class="scale">2</div>
+                    <div class="scale">1</div>
+                </div>
+                <div class="scale-x">
+                    <div class="scale">a</div>
+                    <div class="scale">b</div>
+                    <div class="scale">c</div>
+                    <div class="scale">d</div>
+                    <div class="scale">e</div>
+                    <div class="scale">f</div>
+                    <div class="scale">g</div>
+                    <div class="scale">h</div>
+                </div>
+            </div>
+        <div class="board">
+            <div class="bg">
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+            </div>
+            <div class="pieces">
+                <div class="piece br square-81"></div>
+                <div class="piece bn square-82"></div>
+                <div class="piece bb square-83"></div>
+                <div class="piece bq square-84"></div>
+                <div class="piece bk square-85"></div>
+                <div class="piece bb square-86"></div>
+                <div class="piece bn square-87"></div>
+                <div class="piece br square-88"></div>
+                <div class="piece bp square-71"></div>
+                <div class="piece bp square-72"></div>
+                <div class="piece bp square-73"></div>
+                <div class="piece bp square-74"></div>
+                <div class="piece bp square-75"></div>
+                <div class="piece bp square-76"></div>
+                <div class="piece bp square-77"></div>
+                <div class="piece bp square-78"></div>
+    
+                <div class="piece wp square-28"></div>
+                <div class="piece wp square-27"></div>
+                <div class="piece wp square-26"></div>
+                <div class="piece wp square-25"></div>
+                <div class="piece wp square-24"></div>
+                <div class="piece wp square-23"></div>
+                <div class="piece wp square-22"></div>
+                <div class="piece wp square-21"></div>
+                <div class="piece wr square-18"></div>
+                <div class="piece wn square-17"></div>
+                <div class="piece wb square-16"></div>
+                <div class="piece wk square-15"></div>
+                <div class="piece wq square-14"></div>
+                <div class="piece wb square-13"></div>
+                <div class="piece wn square-12"></div>
+                <div class="piece wr square-11"></div>
+            </div>
+        </div>
+    </div>
+    <div class="actions">
+        <div class="header">
+            <span>Move List</span>
+        </div>
+        <div id="movesList">
+
+        </div>
+        <div class="footer">
+            <button class="undo" id="undo">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-80q-75 0-140.5-28.5t-114-77q-48.5-48.5-77-114T120-440h80q0 117 81.5 198.5T480-160q117 0 198.5-81.5T760-440q0-117-81.5-198.5T480-720h-6l62 62-56 58-160-160 160-160 56 58-62 62h6q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-440q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T480-80Z"/></svg>
+            </button>
+        </div>
+    </div>
+    </div>
+    
+</body>
+<style id="chessStyles"></style>
+<script src="script.js"></script>
+</html>
